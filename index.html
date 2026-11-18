@@ -25,6 +25,7 @@
       <aside class="index" aria-label="Journal index">
         <p class="eyebrow">Field notes / Index</p>
         <nav aria-label="Weekly entries">
+          <a class="week-link" href="#week-09"><span class="week-number">09</span><span>Credits editor<br>&amp; island selection</span><span aria-hidden="true">↗</span></a>
           <a class="week-link" href="#week-08"><span class="week-number">08</span><span>Credits page<br>& interaction testing</span><span aria-hidden="true">↗</span></a>
           <a class="week-link" href="#week-07"><span class="week-number">07</span><span>Connection editing<br>& interface cleanup</span><span aria-hidden="true">↗</span></a>
           <a class="week-link" href="#week-06"><span class="week-number">06</span><span>Components<br>& shared water data</span><span aria-hidden="true">↗</span></a>
@@ -37,6 +38,36 @@
         <p class="index-note">An ongoing record of ideas, conversations and design decisions.</p>
       </aside>
       <div class="entries">
+        <article class="entry" id="week-09">
+          <header class="entry-header">
+            <div class="entry-meta"><span class="week-badge">Week 09</span><time datetime="2026-11-17">November 17, 2026</time><span>Credits editor &amp; island selection</span></div>
+            <h2>Updating the credits<br>and focusing on an island</h2>
+            <p class="entry-deck">This week I brought my credits prototype into our group map and went back to a detail that bothered me when I clicked Seagull Island.</p>
+          </header>
+          <div class="prose">
+            <h3>What happens when Liz needs to add someone?</h3>
+            <p>Last week I had the paper boat working in a separate prototype. This week I added the page to our group project at <code>/credits</code>. I tried matching the fonts to the homepage, then went back to Georgia for the big title and Arial for the smaller labels. I liked how the two lines of “Hochelaga Archipelago” looked next to the little boat in the original.</p>
+          </div>
+<figure class="discussion week8-evidence"><a href="assets/week9-opening.png" target="_blank" rel="noopener"><img src="assets/week9-opening.png" alt="Credits opening running inside the shared project." loading="lazy"></a><figcaption><span>01 / Credits in the group project</span>The same boat journey now opens at /credits.</figcaption></figure>
+          <div class="prose">
+            <p>In my prototype, adding one person meant opening the JavaScript and finding the right list. I wanted Liz to be able to do that herself. I made an editor at <code>/credits/edit</code> where she can add a contributor, change their role, or make a whole new section. She can also change the text size, bold and italics, down to the lines the seagull says. Edits save as a draft in her browser. She can preview the page and export one JSON file for us to publish.</p>
+            <p>Adding sections raised a question I hadn’t thought about when the list was fixed. Where would the boat end up if we added ten more names? The river now adds bends as the page gets taller. The gull stays in the section just before the ending, and the boat still reaches the dock in the final section.</p>
+          </div>
+<figure class="discussion week8-evidence"><a href="assets/week9-editor.png" target="_blank" rel="noopener"><img src="assets/week9-editor.png" alt="Credits editor open to the seagull dialogue and its text controls." loading="lazy"></a><figcaption><span>02 / Editing a draft</span>Even “Still no fries?” has its own editable field.</figcaption></figure>
+          <div class="prose">
+            <h3>Getting the edge of the island right</h3>
+            <p>On the map, I wanted the selected island to lift off the water a little, like the paper edge in our Figma design. My first try filled the coastline we use to guide the currents. That shape works for water flowing around the island, but when I put it over the painting, the outline didn’t match. I also tried a warm orange tint. Clicking the brown island suddenly felt like switching to a different piece of artwork.</p>
+            <p>I put the two versions next to each other and paid attention to the little notch at the bottom. I wanted to keep that notch and the faded brush marks around it. I ended up using the transparent edge of the original PNG to draw a thin paper rim and a shadow underneath. I added an <em>Island highlight</em> checkbox to my current controls so I could compare both versions on the map.</p>
+          </div>
+<figure class="discussion week8-evidence"><a href="assets/week9-coast.png" target="_blank" rel="noopener"><img src="assets/week9-coast.png" alt="The original brown watercolor island on the left and the same island with a pale rim and shadow on the right." loading="lazy"></a><figcaption><span>03 / Before and after</span>The notch at the bottom is still there. The shadow makes it easier to see where the island ends.</figcaption></figure>
+          <div class="prose">
+            <h3>Getting back to where I was</h3>
+            <p>I also moved the zoom slider to the bottom left to match our layout. Clicking an island now brings it toward the centre and zooms in. Starting at 100%, I land at 145%. Clicking the water, closing the card, or choosing Overview takes me back to my previous view. That last part mattered to me because I might have already adjusted the slider before picking an island.</p>
+          </div>
+<figure class="discussion week8-evidence"><a href="assets/week9-focus.png" target="_blank" rel="noopener"><img src="assets/week9-focus.png" alt="Seagull Island selected with its preview card, the highlight checkbox enabled, and the zoom slider at 145%." loading="lazy"></a><figcaption><span>04 / Selecting Seagull Island</span>I can check the outline at the same zoom by switching the highlight on and off.</figcaption></figure>
+          <div class="prose"></div>
+          <footer class="entry-footer"><span>CART 470 / Week 09</span><a href="#top">Back to top ↑</a></footer>
+        </article>
         <article class="entry" id="week-08">
           <header class="entry-header">
             <div class="entry-meta"><span class="week-badge">Week 08</span><time datetime="2026-11-10">November 10, 2026</time><span>Credits page & interaction testing</span></div>
