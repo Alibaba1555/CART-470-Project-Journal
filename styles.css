@@ -57,3 +57,45 @@
 #credits-frame-wrap iframe{display:block;width:100%;height:740px;border:1px solid var(--line);border-radius:4px;background:#f2f0e6}
 @media(max-width:620px){#credits-frame-wrap iframe{height:620px}}
 @media print{#credits-frame-wrap{display:none}}
+
+/* Antique chart theme, matching the Hochelaga map. */
+@font-face{font-family:'IM Fell English';src:url('assets/fonts/IMFeENrm28P.ttf') format('truetype');font-display:swap}
+@font-face{font-family:'Chart Italic';src:url('assets/fonts/cormorant-garamond-latin-500-italic.woff2') format('woff2');font-style:italic;font-weight:500;font-display:swap}
+:root{--paper:#e4e2da;--ink:#3f3d36;--muted:#646258;--line:#bdb8a8;--blue:#d3dfdf;--green:#dbe0cf;--accent:#824d38;--rose:#e6d6cc;--white:#f0eee7;--water:#5f8487;--card:#efece3}
+body{background:var(--paper) radial-gradient(ellipse at 50% 0%,#eceae3 0%,transparent 65%) fixed;font-family:Georgia,'Times New Roman',serif;color:var(--ink)}
+body::before{content:'';position:fixed;inset:10px;border:1px solid var(--ink);box-shadow:inset 0 0 0 3px var(--paper),inset 0 0 0 4px rgba(75,67,56,.55);pointer-events:none;z-index:5}
+::selection{background:#c7d6d6}
+.brand,h1,.entry-header h2,.prose h3,.project-note h2,.week-number,.reflection p,.perspective-concept h3,.water-preview h3{font-family:'IM Fell English',Georgia,serif;letter-spacing:0}
+h1{letter-spacing:-.01em}h1 em{color:var(--accent)}
+.eyebrow,.label,.course-term,.entry-meta,figcaption,.index-note,.entry-footer,.site-footer{font-family:'Chart Italic',Georgia,serif;font-style:italic}
+.eyebrow,.label{text-transform:none;letter-spacing:.06em;font-weight:500;font-size:.95rem}
+.masthead{border-bottom:3px double var(--line)}
+.journal-layout{border-top:3px double var(--ink)}
+.entry+.entry{border-top:3px double var(--ink)}
+.tags span{background:var(--blue);border:1px solid #a9bdbd;border-radius:0}
+.tags span:nth-child(2){background:var(--rose);border-color:#cdb2a3}
+.tags span:nth-child(3){background:var(--green);border-color:#b8bfa6}
+.week-link{background:rgba(95,132,135,.07);border-color:#c3cbc6;transition:background .2s,color .2s}
+.week-link:nth-child(even){background:rgba(95,132,135,.13)}
+.week-link .week-number{color:var(--water)}
+.week-link:hover{background:var(--blue)}
+.week-link[aria-current]{background:var(--water);color:#f3f1ea;box-shadow:inset 4px 0 0 var(--accent)}
+.week-link[aria-current] .week-number{color:#f3f1ea}
+.week-badge{background:none;padding:.3rem 1.6rem .45rem;border-radius:0;color:var(--ink);font-family:'IM Fell English',Georgia,serif;font-style:normal;font-size:.9rem;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 34' preserveAspectRatio='none'%3E%3Cpath d='M4 4Q100 0 196 4L188 17L196 30Q100 26 4 30L12 17Z' fill='%23d3dfdf' stroke='%233f3d36' stroke-width='1'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+.reflection{background:var(--blue);border:0;border-left:3px solid var(--water);box-shadow:none}
+.discussion>a{background:#d8d5cb;border:1px solid var(--line);padding:5px;box-shadow:0 2px 6px rgba(60,46,28,.12)}
+.discussion img{filter:sepia(.04)}
+.water-preview,.perspective-demo,.concept-flow li{background:var(--card);border-color:var(--line);border-radius:0}
+.preview-actions button{background:var(--ink);border-radius:0}
+.perspective-switch input:checked+label{background:var(--ink)}
+a:focus-visible{outline-color:var(--accent)}
+.prose a{color:var(--accent)}
+.site-footer{border-top:3px double var(--line)}
+@media print{body::before{display:none}}
+
+/* Week 11 Part 2 gallery. */
+.discussion--pair{grid-template-columns:1fr 1fr}
+.discussion--pair figcaption{margin-top:.2rem}
+.discussion--single{grid-template-columns:1fr}
+@media(max-width:620px){.discussion--pair{grid-template-columns:1fr}}
