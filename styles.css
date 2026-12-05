@@ -99,3 +99,23 @@ a:focus-visible{outline-color:var(--accent)}
 .discussion--pair figcaption{margin-top:.2rem}
 .discussion--single{grid-template-columns:1fr}
 @media(max-width:620px){.discussion--pair{grid-template-columns:1fr}}
+
+/* Journal index: its own scroll area beside the entries (desktop and tablet). */
+@media(min-width:621px){
+.index{display:flex;flex-direction:column;max-height:calc(100vh - 4rem);max-height:calc(100dvh - 4rem)}
+.index>.eyebrow{flex:none}
+.index-scroll{position:relative;flex:1 1 auto;min-height:0;display:flex;flex-direction:column}
+.index nav{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--water) transparent;cursor:grab;touch-action:pan-y;padding-right:4px}
+.index nav.is-dragging{cursor:grabbing;user-select:none;scroll-behavior:auto}
+.index nav.is-dragging a{pointer-events:none}
+.index nav::-webkit-scrollbar{width:6px}
+.index nav::-webkit-scrollbar-thumb{background:var(--water);border-radius:3px}
+.index nav::-webkit-scrollbar-track{background:transparent}
+.index-scroll::before,.index-scroll::after{content:"";position:absolute;left:0;right:10px;height:28px;pointer-events:none;opacity:0;transition:opacity .2s;z-index:1}
+.index-scroll::before{top:0;background:linear-gradient(var(--paper,#f4f1e8),transparent)}
+.index-scroll::after{bottom:0;background:linear-gradient(transparent,var(--paper,#f4f1e8))}
+.index-scroll.can-up::before,.index-scroll.can-down::after{opacity:1}
+.index-hint{flex:none;margin:.6rem 0 0;font-size:.75rem;color:var(--muted);font-style:italic}
+.index-note{flex:none}
+}
+@media(max-width:620px){.index-hint{display:none}}
