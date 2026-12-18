@@ -119,3 +119,6 @@ a:focus-visible{outline-color:var(--accent)}
 .index-note{flex:none}
 }
 @media(max-width:620px){.index-hint{display:none}}
+
+/* Video in an entry (Dec 17). */
+.discussion--video{grid-template-columns:1fr}.discussion video{display:block;width:100%;height:auto;background:#1f1b16;border:1px solid var(--line);box-shadow:0 2px 6px rgba(60,46,28,.12)}
